@@ -1,0 +1,9 @@
+სწორი ბრძანებები.
+git checkout -b axali-gverdi
+touch kontaqti.html
+git add .
+git commit -m "davamate kontaqti"
+git push -u origin axali-gverdi
+git checkout main
+git merge axali-gverdi
+git push
